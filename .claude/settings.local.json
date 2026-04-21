@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv venv *)",
+      "Bash(uv sync *)",
+      "Bash(npm install *)",
+      "Bash(powershell -Command \"start 'http://localhost:3000'\")",
+      "Bash(powershell -Command \"start 'http://localhost:8001/docs'\")",
+      "Bash(curl -s http://localhost:8001/api/dashboard/summary22)",
+      "Bash(python3 *)",
+      "Bash(curl -s http://localhost:8001/api/demand)",
+      "Bash(awk '{print $2}')",
+      "Bash(xargs kill *)",
+      "Bash(uv run *)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill /PID 36840 /F)",
+      "Bash(kill -9 36840)",
+      "Bash(curl -s \"http://localhost:8001/api/demand?_=$\\(date +%s%N\\)\")",
+      "Bash(pkill -f \"uv run python\")",
+      "Bash(taskkill /IM python.exe /F)",
+      "Bash(true sleep *)",
+      "Bash(tee /tmp/backend_new.log)",
+      "Bash(taskkill /F /IM uvicorn.exe)",
+      "Bash(explorer \"http://localhost:3000/restocking\")",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(curl -s http://localhost:8001/)",
+      "Bash(curl -s http://localhost:3000/index.html)",
+      "mcp__ide__getDiagnostics",
+      "Bash(npm run *)",
+      "Bash(timeout 30s cat C:\\\\Users\\\\pravk\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-pravk-Downloads-inventory-management-main\\\\7ae86fb5-bfb7-4964-9661-b82b37dd9bfe\\\\tasks\\\\bk3hu5zvf.output)",
+      "Bash(python -m uvicorn main:app --reload --port 8001)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}
